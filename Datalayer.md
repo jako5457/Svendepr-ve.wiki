@@ -1,7 +1,4 @@
 # Datalayer
-## Indhold
-- Entiteter
-- KlasseDiagram
 
 ## Entiteter
 | Navn          | Beskrivelse                             |
